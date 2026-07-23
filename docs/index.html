@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Masking &amp; Cancellation — Domains, Facets &amp; Interactive Apps</title>
+  <meta name="description" content="Masking and cancellation effects in hierarchical personality models (HEXACO): definitions, key studies, an illustrative prerequisites table, and interactive Shiny apps contrasting p-value and Bayesian approaches.">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav">
+    <div class="nav-inner">
+      <a class="brand" href="index.html">
+        <span class="logo">M/C</span>
+        <span class="brand-txt">Masking &amp; Cancellation<small>Domains vs. facets in personality</small></span>
+      </a>
+      <div class="nav-links">
+        <a href="index.html" class="active">Home</a>
+        <a href="definitions.html">Definitions</a>
+        <a href="paper.html">Paper</a>
+        <a href="apps.html" class="cta">Interactive apps</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="wrap">
+      <p class="kicker">HEXACO · Domains &amp; facets</p>
+      <h1>When broad traits <span class="hl">hide</span> what narrow facets reveal.</h1>
+      <p class="lead">
+        In hierarchical personality models, broad <strong>domains</strong> are built from narrower
+        <strong>facets</strong>. Sometimes the domain-level picture is misleading: a strong facet is
+        watered down (<em>masking</em>), or two opposing facets erase each other so the domain looks
+        irrelevant (<em>cancellation</em>). This site defines both effects, walks through two key
+        studies, and links to interactive apps that let you explore them under both
+        <strong>p-value</strong> and <strong>Bayesian</strong> lenses.
+      </p>
+      <div class="hero-tags">
+        <span class="tag red">Masking</span>
+        <span class="tag red">Cancellation</span>
+        <span class="tag">HEXACO</span>
+        <span class="tag">Meta-analysis</span>
+        <span class="tag">Bayesian inference</span>
+        <span class="tag">R · Shiny</span>
+      </div>
+      <div class="btn-row">
+        <a class="btn primary" href="apps.html">Open the interactive apps <span class="arrow">→</span></a>
+        <a class="btn" href="definitions.html">Read the definitions</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- WHAT ARE THEY -->
+  <section>
+    <div class="wrap narrow">
+      <p class="kicker">The core idea</p>
+      <h2>Two ways a domain can mislead you</h2>
+      <p>
+        The <strong>bandwidth–fidelity</strong> question asks whether we should predict outcomes from
+        broad personality domains or from their constituent facets. A common assumption is that a
+        domain simply summarises its facets. But facets belonging to the same domain can relate to a
+        criterion in <em>differential</em> — sometimes even opposite — ways. When that happens,
+        aggregating them into a single domain score can distort the truth.
+      </p>
+
+      <div class="def-box mask">
+        <h4>Masking</h4>
+        <p>
+          The domain <strong>is</strong> significantly related to the criterion, but that single number
+          conceals real differences between its facets: at least one facet relates
+          <strong>more strongly</strong> than the domain and at least one relates
+          <strong>more weakly</strong>. The domain "masks" the standout facet by averaging it with the rest.
+        </p>
+      </div>
+
+      <div class="def-box cancel">
+        <h4>Cancellation</h4>
+        <p>
+          The domain shows <strong>no</strong> significant relation with the criterion — yet its facets
+          do. Typically one facet relates positively and another negatively, so combining them into the
+          domain makes the signal "cancel out." The domain looks irrelevant even though specific facets matter.
+        </p>
+      </div>
+
+      <p class="muted">
+        Both effects share a practical moral: to understand <em>why</em> a trait predicts an outcome,
+        you often have to look below the domain, at the facet level.
+      </p>
+    </div>
+  </section>
+
+  <!-- EXPLORE CARDS -->
+  <section>
+    <div class="wrap">
+      <p class="kicker">Explore</p>
+      <h2>Where to go from here</h2>
+      <div class="grid cols-3" style="margin-top: 30px;">
+
+        <a class="card link" href="definitions.html">
+          <div class="card-ico">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+          </div>
+          <span class="num">01</span>
+          <h3>Definitions &amp; studies</h3>
+          <p class="muted">How Pletzer et al. (2020) and de Vries et al. (2020) defined masking and cancellation — plus the prerequisites table that distinguishes weak from strong effects.</p>
+          <span class="card-more">Read the definitions <span class="arrow">→</span></span>
+        </a>
+
+        <a class="card link" href="apps.html">
+          <div class="card-ico">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 15l3-3 3 2 4-5"/></svg>
+          </div>
+          <span class="num">02</span>
+          <h3>Interactive apps</h3>
+          <p class="muted">Two Shiny apps: one grounded in p-values and significance testing, one in the Bayesian approach that addresses their limitations. Code is on GitHub.</p>
+          <span class="card-more">Launch the apps <span class="arrow">→</span></span>
+        </a>
+
+        <a class="card link" href="paper.html">
+          <div class="card-ico">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M9 13h6M9 17h6"/></svg>
+          </div>
+          <span class="num">03</span>
+          <h3>Our paper</h3>
+          <p class="muted"><em>Masking and cancellation in behavioral addiction</em> — a manuscript currently under review. This page is a placeholder that we will expand as the work progresses.</p>
+          <span class="card-more">See the paper page <span class="arrow">→</span></span>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div>
+          <div class="brand" style="margin-bottom:14px;">
+            <span class="logo">M/C</span>
+            <span class="brand-txt">Masking &amp; Cancellation</span>
+          </div>
+          <p class="muted" style="font-size:0.88rem;">
+            An open resource on masking and cancellation effects in hierarchical personality
+            models, with interactive apps contrasting frequentist and Bayesian inference.
+          </p>
+        </div>
+        <div>
+          <h5>Navigate</h5>
+          <a href="index.html">Home</a>
+          <a href="definitions.html">Definitions &amp; studies</a>
+          <a href="paper.html">Paper (under review)</a>
+          <a href="apps.html">Interactive apps</a>
+        </div>
+        <div>
+          <h5>Code &amp; apps</h5>
+          <a href="https://github.com/jbuczny/masking_cancellation" target="_blank" rel="noopener">GitHub repository ↗</a>
+          <a href="https://maskingcancellation.shinyapps.io/pvalues/" target="_blank" rel="noopener">p-values app ↗</a>
+          <a href="https://maskingcancellation.shinyapps.io/bayesian/" target="_blank" rel="noopener">Bayesian app ↗</a>
+        </div>
+      </div>
+      <div class="footer refs" style="margin-top:30px;">
+        <h5>Key references</h5>
+        <p>Pletzer, J. L., Oostrom, J. K., Bentvelzen, M., &amp; de Vries, R. E. (2020). Comparing domain- and facet-level relations of the HEXACO personality model with workplace deviance: A meta-analysis. <em>Personality and Individual Differences, 152</em>, 109539.</p>
+        <p>de Vries, R. E., Pronk, J., Olthof, T., &amp; Goossens, F. A. (2020). Getting along and/or getting ahead: Differential HEXACO personality correlates of likeability and popularity among adolescents. <em>European Journal of Personality, 34</em>, 245–261.</p>
+      </div>
+      <div class="foot-bottom">
+        <span class="muted">© <span id="yr"></span> Masking &amp; Cancellation project</span>
+        <span class="muted">Built as a static site · hosted on GitHub Pages</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>document.getElementById('yr').textContent = new Date().getFullYear();</script>
+</body>
+</html>

@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive Apps — from p-values to Bayesian</title>
+  <meta name="description" content="Two Shiny apps for exploring masking and cancellation effects: one built on p-values and significance testing, one on the Bayesian approach that addresses their limitations. App code is on GitHub.">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+  <nav class="nav">
+    <div class="nav-inner">
+      <a class="brand" href="index.html">
+        <span class="logo">M/C</span>
+        <span class="brand-txt">Masking &amp; Cancellation<small>Domains vs. facets in personality</small></span>
+      </a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="definitions.html">Definitions</a>
+        <a href="paper.html">Paper</a>
+        <a href="apps.html" class="cta active">Interactive apps</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero" style="padding-bottom:30px;">
+    <div class="wrap">
+      <p class="kicker">Interactive apps</p>
+      <h1 style="max-width:20ch;">From p-values to the Bayesian approach</h1>
+      <p class="lead" style="max-width:64ch;">
+        Deciding whether a masking or cancellation effect exists means making a series of statistical
+        judgements — is a domain's correlation "zero," is one correlation "larger" than another? These two
+        Shiny apps let you explore those judgements: the first through the familiar lens of
+        <strong>p-values</strong>, the second through the <strong>Bayesian</strong> approach that was built
+        to address their limitations.
+      </p>
+      <div class="btn-row">
+        <a class="btn primary" href="https://maskingcancellation.shinyapps.io/pvalues/" target="_blank" rel="noopener">Open the p-values app <span class="arrow">↗</span></a>
+        <a class="btn" href="https://maskingcancellation.shinyapps.io/bayesian/" target="_blank" rel="noopener">Open the Bayesian app <span class="arrow">↗</span></a>
+      </div>
+    </div>
+  </header>
+
+  <!-- P-VALUES -->
+  <section style="padding-top:22px;">
+    <div class="wrap narrow">
+      <p class="kicker">Step 1 · The starting point</p>
+      <h2>What a p-value tells you</h2>
+      <p>
+        Masking and cancellation are, at bottom, claims about correlations. In the classic framework these
+        claims are tested with <strong>null-hypothesis significance testing (NHST)</strong>. A
+        <strong>p-value</strong> is the probability of obtaining a result at least as extreme as the one
+        observed, <em>assuming the null hypothesis is true</em>. If that probability falls below a
+        threshold — conventionally <code>p &lt; .05</code> — the result is declared "statistically significant."
+      </p>
+      <p>
+        Every condition in the prerequisites table depends on such tests: <em>is the domain–criterion
+        correlation different from zero?</em> <em>Is facet&nbsp;1 significantly more strongly related than
+        facet&nbsp;2, or than the domain?</em> The differences between correlated correlations are assessed
+        with tests such as Meng, Rosenthal &amp; Rubin (1992). The <strong>p-values app</strong> lets you
+        vary these correlations and sample sizes and watch how the significance-based verdict — masking,
+        cancellation, or neither — flips as the numbers change.
+      </p>
+
+      <div class="app-card p" style="margin-top:26px;">
+        <span class="app-kick">Shiny app · Frequentist</span>
+        <h3>The p-values app</h3>
+        <p>
+          Explore how masking and cancellation are established through significance testing, and see how
+          sensitive the conclusions are to the p&nbsp;&lt;&nbsp;.05 cut-off.
+        </p>
+        <a class="btn primary" href="https://maskingcancellation.shinyapps.io/pvalues/" target="_blank" rel="noopener">Launch the p-values app <span class="arrow">↗</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROBLEMS -->
+  <section>
+    <div class="wrap narrow">
+      <p class="kicker">Step 2 · The catch</p>
+      <h2>Why p-values can mislead here</h2>
+      <p>
+        p-values are useful, but they are easy to misread — and masking and cancellation effects lean on
+        exactly the judgements p-values handle poorly. Some recurring problems:
+      </p>
+
+      <ul>
+        <li>
+          <strong>A dichotomy from a continuum.</strong> The <code>.05</code> threshold turns a graded
+          quantity into a hard yes/no. A correlation with <code>p = .049</code> and one with
+          <code>p = .051</code> are treated as categorically different, even though they are nearly identical.
+        </li>
+        <li>
+          <strong>"Not significant" ≠ "zero."</strong> A non-significant domain correlation is
+          <em>absence of evidence</em>, not <em>evidence of absence</em>. Yet cancellation is
+          <em>defined</em> by the domain being unrelated (<span class="rvar">r<sub>d–C</sub></span>
+          <span class="op">=</span> 0). NHST cannot supply positive evidence that the domain really is
+          inert — it can only fail to reject.
+        </li>
+        <li>
+          <strong>Confounded with sample size.</strong> p-values blend effect size and N. With a large
+          enough sample, a trivially small correlation becomes "significant"; with a small sample, a real
+          effect can be missed. The same underlying pattern can look like masking in one study and nothing
+          in another.
+        </li>
+        <li>
+          <strong>Multiple comparisons.</strong> Testing many facets against many criteria inflates the
+          chance of false positives, so some "effects" are artefacts of running many tests.
+        </li>
+        <li>
+          <strong>Frequent misinterpretation.</strong> A p-value is <em>not</em> the probability that the
+          hypothesis is true, nor the probability the result was due to chance — but it is routinely read
+          that way.
+        </li>
+      </ul>
+
+      <div class="callout">
+        <span class="callout-h">The crux for cancellation</span>
+        <p>
+          Because cancellation requires showing that a domain correlation is essentially <strong>zero</strong>,
+          it needs a method that can quantify evidence <em>for</em> a null — something p-values are not
+          designed to do. This is where a Bayesian approach earns its keep.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- BAYESIAN -->
+  <section>
+    <div class="wrap narrow">
+      <p class="kicker">Step 3 · The remedy</p>
+      <h2>How the Bayesian approach helps</h2>
+      <p>
+        Bayesian inference reframes the question. Instead of asking "how surprising is my data if the null
+        were true?", it asks "given the data, how <strong>plausible</strong> are the competing
+        hypotheses?" That shift directly addresses the weaknesses above:
+      </p>
+
+      <div class="table-scroll">
+        <table class="cmp">
+          <thead>
+            <tr><th>Problem with p-values</th><th>What the Bayesian approach offers</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Can't confirm a null (needed for cancellation)</td>
+              <td><strong>Bayes factors</strong> quantify evidence <em>for</em> the null, so a domain correlation of ≈ 0 can be positively supported — not just "failed to reject."</td>
+            </tr>
+            <tr>
+              <td>Forces a yes/no at an arbitrary cut-off</td>
+              <td><strong>Posterior distributions</strong> and <strong>credible intervals</strong> describe the whole range of plausible effect sizes — evidence stays graded.</td>
+            </tr>
+            <tr>
+              <td>Conflates effect size with sample size</td>
+              <td>Evidence is expressed as a <strong>ratio of support</strong> between hypotheses, and uncertainty shrinks visibly as data accumulate.</td>
+            </tr>
+            <tr>
+              <td>Ignores what we already know</td>
+              <td><strong>Priors</strong> let existing knowledge inform the analysis in a transparent, explicit way.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p>
+        For masking and cancellation specifically, this means you can put a genuine number on each
+        condition: how much evidence is there that the domain is unrelated? that facet&nbsp;1 really
+        out-correlates facet&nbsp;2? The <strong>Bayesian app</strong> lets you explore exactly these
+        questions and compare the verdict to the p-values app side by side.
+      </p>
+
+      <div class="app-card b" style="margin-top:26px;">
+        <span class="app-kick">Shiny app · Bayesian</span>
+        <h3>The Bayesian app</h3>
+        <p>
+          Re-examine masking and cancellation with Bayes factors, posteriors, and credible intervals — and
+          see how conclusions can differ from the significance-based approach.
+        </p>
+        <a class="btn primary" href="https://maskingcancellation.shinyapps.io/bayesian/" target="_blank" rel="noopener">Launch the Bayesian app <span class="arrow">↗</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOTH APPS + GITHUB -->
+  <section>
+    <div class="wrap">
+      <div class="narrow" style="margin:0 auto;">
+        <p class="kicker">Launch</p>
+        <h2>Both apps in one place</h2>
+        <p class="muted">Open either app in a new tab. They are best explored together — pick a scenario in one and check the verdict in the other.</p>
+      </div>
+
+      <div class="app-grid">
+        <div class="app-card p">
+          <span class="app-kick">Frequentist</span>
+          <h3>p-values app</h3>
+          <p>Masking and cancellation through null-hypothesis significance testing.</p>
+          <a class="btn primary" href="https://maskingcancellation.shinyapps.io/pvalues/" target="_blank" rel="noopener">maskingcancellation.shinyapps.io/pvalues <span class="arrow">↗</span></a>
+        </div>
+        <div class="app-card b">
+          <span class="app-kick">Bayesian</span>
+          <h3>Bayesian app</h3>
+          <p>The same effects re-examined with Bayes factors and posterior distributions.</p>
+          <a class="btn primary" href="https://maskingcancellation.shinyapps.io/bayesian/" target="_blank" rel="noopener">maskingcancellation.shinyapps.io/bayesian <span class="arrow">↗</span></a>
+        </div>
+      </div>
+
+      <div class="narrow" style="margin:28px auto 0;">
+        <div class="card" style="border-color:rgba(229,72,77,0.4);">
+          <div style="display:flex; align-items:center; gap:14px; margin-bottom:14px;">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" style="color:#fff; flex:0 0 auto;"><path d="M12 .5C5.7.5.5 5.7.5 12c0 5.1 3.3 9.4 7.9 10.9.6.1.8-.3.8-.6v-2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.7-1.3-1.7-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.7 1.3 3.4 1 .1-.8.4-1.3.7-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.5 18.3 4.8 18.3 4.8c.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6 4.6-1.5 7.9-5.8 7.9-10.9C23.5 5.7 18.3.5 12 .5z"/></svg>
+            <h3 style="margin:0;">Download &amp; run the code yourself</h3>
+          </div>
+          <p>
+            Both apps are open source. You can inspect the R/Shiny code, run the apps locally, or adapt
+            them for your own analyses — everything lives in the project's GitHub repository.
+          </p>
+          <div class="btn-row" style="margin-top:20px;">
+            <a class="btn primary" href="https://github.com/jbuczny/masking_cancellation" target="_blank" rel="noopener">github.com/jbuczny/masking_cancellation <span class="arrow">↗</span></a>
+          </div>
+          <p class="muted" style="font-size:0.88rem; margin:18px 0 0;">
+            Prefer the command line? Clone the repository directly:
+          </p>
+          <pre><code>git clone https://github.com/jbuczny/masking_cancellation.git</code></pre>
+          <p class="muted" style="font-size:0.88rem; margin:0;">
+            Then open the app folder in R and run <code>shiny::runApp()</code> (requires the packages listed in the repository).
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div>
+          <div class="brand" style="margin-bottom:14px;">
+            <span class="logo">M/C</span>
+            <span class="brand-txt">Masking &amp; Cancellation</span>
+          </div>
+          <p class="muted" style="font-size:0.88rem;">
+            An open resource on masking and cancellation effects in hierarchical personality models.
+          </p>
+        </div>
+        <div>
+          <h5>Navigate</h5>
+          <a href="index.html">Home</a>
+          <a href="definitions.html">Definitions &amp; studies</a>
+          <a href="paper.html">Paper (under review)</a>
+          <a href="apps.html">Interactive apps</a>
+        </div>
+        <div>
+          <h5>Code &amp; apps</h5>
+          <a href="https://github.com/jbuczny/masking_cancellation" target="_blank" rel="noopener">GitHub repository ↗</a>
+          <a href="https://maskingcancellation.shinyapps.io/pvalues/" target="_blank" rel="noopener">p-values app ↗</a>
+          <a href="https://maskingcancellation.shinyapps.io/bayesian/" target="_blank" rel="noopener">Bayesian app ↗</a>
+        </div>
+      </div>
+      <div class="foot-bottom">
+        <span class="muted">© <span id="yr"></span> Masking &amp; Cancellation project</span>
+        <span class="muted">Built as a static site · hosted on GitHub Pages</span>
+      </div>
+    </div>
+  </footer>
+  <script>document.getElementById('yr').textContent = new Date().getFullYear();</script>
+</body>
+</html>

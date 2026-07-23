@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Definitions &amp; Studies — Masking &amp; Cancellation</title>
+  <meta name="description" content="How Pletzer et al. (2020) and de Vries et al. (2020) defined masking and cancellation effects in the HEXACO model, with an illustrative table of the prerequisites for weak and strong effects.">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+  <nav class="nav">
+    <div class="nav-inner">
+      <a class="brand" href="index.html">
+        <span class="logo">M/C</span>
+        <span class="brand-txt">Masking &amp; Cancellation<small>Domains vs. facets in personality</small></span>
+      </a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="definitions.html" class="active">Definitions</a>
+        <a href="paper.html">Paper</a>
+        <a href="apps.html" class="cta">Interactive apps</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- INTRO -->
+  <header class="hero" style="padding-bottom:34px;">
+    <div class="wrap">
+      <p class="kicker">Definitions &amp; studies</p>
+      <h1 style="max-width:20ch;">Defining masking and cancellation</h1>
+      <p class="lead" style="max-width:64ch;">
+        Both effects describe a mismatch between what a broad personality <strong>domain</strong> tells
+        us about a criterion and what its narrower <strong>facets</strong> tell us. Below, we set out the
+        general logic, then show precisely how two influential HEXACO studies defined and tested these
+        effects — and finish with a table that formalises the prerequisites.
+      </p>
+    </div>
+  </header>
+
+  <!-- GENERAL -->
+  <section style="padding-top:24px;">
+    <div class="wrap narrow">
+      <h2>The general logic</h2>
+      <p>
+        The HEXACO model organises personality into six broad domains — Honesty-Humility, Emotionality,
+        eXtraversion, Agreeableness, Conscientiousness, and Openness to Experience — each composed of
+        four narrower facets. A <strong>domain</strong> score is essentially an average of its facets.
+        Averaging is helpful when facets behave alike, but it can distort the picture when they do not.
+      </p>
+      <p>
+        Write <span class="rvar">r<sub>d–C</sub></span> for the correlation of a <strong>d</strong>omain
+        with a <strong>c</strong>riterion, and <span class="rvar">r<sub>f1–C</sub></span> and
+        <span class="rvar">r<sub>f2–C</sub></span> for two of its facets (with facet&nbsp;1 the stronger
+        correlate). Two problematic patterns can arise:
+      </p>
+
+      <div class="def-box mask">
+        <h4>Masking — the domain is related, but hides differences</h4>
+        <p>
+          The domain <strong>is</strong> significantly correlated with the criterion
+          (<span class="rvar">r<sub>d–C</sub></span> <span class="op">≠</span> 0), yet one facet correlates
+          more strongly than the domain and another more weakly. The strong facet is "masked" because it
+          is averaged together with weaker siblings.
+        </p>
+      </div>
+
+      <div class="def-box cancel">
+        <h4>Cancellation — the domain looks unrelated, but isn't inert</h4>
+        <p>
+          The domain shows <strong>no</strong> significant correlation with the criterion
+          (<span class="rvar">r<sub>d–C</sub></span> <span class="op">=</span> 0), yet at least one facet
+          does — often with facets pulling in opposite directions. Their contributions cancel when summed
+          into the domain, hiding genuine facet-level associations.
+        </p>
+      </div>
+
+      <p class="muted">
+        The two studies below turn this intuition into explicit, testable conditions.
+      </p>
+    </div>
+  </section>
+
+  <!-- PLETZER -->
+  <section>
+    <div class="wrap narrow">
+      <p class="kicker">Study 1</p>
+      <h2>Pletzer et al. (2020)</h2>
+
+      <div class="study">
+        <div class="study-head">
+          <span class="study-tag">Meta-analysis · Workplace deviance</span>
+        </div>
+        <h3 style="margin-top:6px;">What they did</h3>
+        <p>
+          Pletzer and colleagues conducted a <strong>meta-analysis</strong> of how the HEXACO domains and
+          facets relate to <strong>workplace deviance</strong> (WD) — voluntary behaviour that violates
+          organisational norms. They synthesised effect sizes across studies and re-analysed pooled raw
+          data to compare the criterion-related validity of broad domains against their constituent facets,
+          using robust variance-estimation meta-regressions to formally test for masking and cancellation.
+        </p>
+        <div class="facts">
+          <div class="fact"><div class="big">29</div><div class="lbl">studies (from 23 articles)</div></div>
+          <div class="fact"><div class="big">2,570</div><div class="lbl">participants (pooled data)</div></div>
+          <div class="fact"><div class="big">6 + 24</div><div class="lbl">domains &amp; facets tested</div></div>
+        </div>
+
+        <h3>How they defined the effects</h3>
+        <p>Pletzer et al. used a binary ("full effect") definition tied to statistical significance:</p>
+
+        <div class="def-box mask">
+          <h4>Full masking effect</h4>
+          <p>A masking effect is present when all three conditions hold:</p>
+          <div class="formula">
+            <span class="rvar">r<sub>d–WD</sub></span> <span class="op">&lt;</span> <span class="rvar">r<sub>f1–WD</sub></span><br>
+            <span class="rvar">r<sub>d–WD</sub></span> <span class="op">&gt;</span> <span class="rvar">r<sub>f2–WD</sub></span><br>
+            <span class="rvar">r<sub>f1–WD</sub></span> <span class="op">&gt;</span> <span class="rvar">r<sub>f2–WD</sub></span>
+          </div>
+          <p style="margin-bottom:0;">That is, one facet correlates <em>more</em> strongly with deviance than the domain, another <em>less</em> strongly, and the two facets differ from each other.</p>
+        </div>
+
+        <div class="def-box cancel">
+          <h4>Full cancellation effect</h4>
+          <p style="margin-bottom:0;">
+            A cancellation effect is present when the <strong>domain does not</strong> correlate
+            significantly with workplace deviance, whereas one of its facets correlates significantly
+            <strong>positively</strong> and another significantly <strong>negatively</strong>.
+          </p>
+        </div>
+
+        <h3>What they found</h3>
+        <ul>
+          <li>A <strong>masking effect for Honesty-Humility</strong>: the <em>Fairness</em> facet correlated more negatively with deviance (ρ = −.52) than the domain (ρ = −.42), while <em>Greed Avoidance</em> and <em>Modesty</em> correlated less negatively — so the domain masked Fairness.</li>
+          <li>A <strong>cancellation effect for Openness to Experience</strong>: the domain was unrelated to deviance, yet <em>Aesthetic Appreciation</em> correlated negatively (ρ = −.15) and <em>Unconventionality</em> positively (ρ = +.11), cancelling out.</li>
+          <li>More broadly, facets often <strong>outperformed</strong> domains — the single Fairness facet explained nearly as much variance in deviance as all six domains combined.</li>
+        </ul>
+
+        <div class="cite">
+          Pletzer, J. L., Oostrom, J. K., Bentvelzen, M., &amp; de Vries, R. E. (2020). Comparing domain- and
+          facet-level relations of the HEXACO personality model with workplace deviance: A meta-analysis.
+          <em>Personality and Individual Differences, 152</em>, 109539.
+          <a href="https://doi.org/10.1016/j.paid.2019.109539" target="_blank" rel="noopener">https://doi.org/10.1016/j.paid.2019.109539</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DE VRIES -->
+  <section>
+    <div class="wrap narrow">
+      <p class="kicker">Study 2</p>
+      <h2>de Vries et al. (2020)</h2>
+
+      <div class="study">
+        <div class="study-head">
+          <span class="study-tag">Adolescents · Likeability &amp; popularity</span>
+        </div>
+        <h3 style="margin-top:6px;">What they did</h3>
+        <p>
+          de Vries and colleagues studied <strong>552 early adolescents</strong> (12–14 years), measuring
+          HEXACO personality with the self-report <strong>HEXACO-SPI</strong> and obtaining
+          <strong>peer (sociometric) nominations</strong> of two outcomes: <em>likeability</em> (getting
+          along) and <em>popularity</em> (getting ahead). Because predictor and criteria came from
+          independent sources, they could test whether facets differentially predict these outcomes, and
+          whether masking and cancellation occur — using the Meng, Rosenthal &amp; Rubin (1992) test for
+          differences between correlated correlations, corrected for each facet's correlation with its own domain.
+        </p>
+        <div class="facts">
+          <div class="fact"><div class="big">552</div><div class="lbl">early adolescents</div></div>
+          <div class="fact"><div class="big">2</div><div class="lbl">peer-rated outcomes</div></div>
+          <div class="fact"><div class="big">Weak / Strong</div><div class="lbl">effect distinction introduced</div></div>
+        </div>
+
+        <h3>How they defined the effects</h3>
+        <p>
+          Their key contribution was to <strong>grade</strong> the effects into <strong>weak</strong> and
+          <strong>strong</strong> versions. Order the two facets so facet&nbsp;1 has the stronger relation
+          with the criterion (<span class="rvar">r<sub>f1–C</sub></span> <span class="op">&gt;</span>
+          <span class="rvar">r<sub>f2–C</sub></span>). The distinction turns on how many of the
+          domain-comparison conditions are met:
+        </p>
+
+        <div class="def-box mask">
+          <h4>Masking (domain <span class="rvar">r<sub>d–C</sub></span> <span class="op">≠</span> 0)</h4>
+          <p><strong>Weak masking</strong> — the facets differ, and the facet–domain gap holds on <em>one</em> side:</p>
+          <div class="formula">
+            <span class="rvar">r<sub>f1–C</sub></span> <span class="op">&gt;</span> <span class="rvar">r<sub>f2–C</sub></span>
+            &nbsp;<span class="connector" style="margin:0;">AND</span>&nbsp;
+            ( <span class="rvar">r<sub>f1–C</sub></span> <span class="op">&gt;</span> <span class="rvar">r<sub>d–C</sub></span>
+            &nbsp;<span class="connector" style="margin:0;">OR</span>&nbsp;
+            <span class="rvar">r<sub>f2–C</sub></span> <span class="op">&lt;</span> <span class="rvar">r<sub>d–C</sub></span> )
+          </div>
+          <p><strong>Strong masking</strong> — the facets differ, and the gap holds on <em>both</em> sides:</p>
+          <div class="formula" style="margin-bottom:0;">
+            <span class="rvar">r<sub>f1–C</sub></span> <span class="op">&gt;</span> <span class="rvar">r<sub>f2–C</sub></span>
+            &nbsp;<span class="connector" style="margin:0;">AND</span>&nbsp;
+            <span class="rvar">r<sub>f1–C</sub></span> <span class="op">&gt;</span> <span class="rvar">r<sub>d–C</sub></span>
+            &nbsp;<span class="connector" style="margin:0;">AND</span>&nbsp;
+            <span class="rvar">r<sub>f2–C</sub></span> <span class="op">&lt;</span> <span class="rvar">r<sub>d–C</sub></span>
+          </div>
+        </div>
+
+        <div class="def-box cancel">
+          <h4>Cancellation (domain <span class="rvar">r<sub>d–C</sub></span> <span class="op">=</span> 0)</h4>
+          <p style="margin-bottom:0;">
+            The <strong>weak</strong> and <strong>strong</strong> conditions are identical to masking — but
+            with one crucial difference: the domain is <strong>not</strong> significantly related to the
+            criterion, while at least one facet <strong>is</strong>. In other words, cancellation is
+            "masking where the domain has been reduced to zero."
+          </p>
+        </div>
+
+        <h3>What they found</h3>
+        <ul>
+          <li><strong>Strong masking in 5 of 6 domains</strong> when predicting <em>popularity</em> — the domain-level correlations badly understated facets such as social boldness, greed avoidance, fearfulness, gentleness, and prudence.</li>
+          <li><strong>Weak masking and cancellation</strong> appeared in the prediction of <em>likeability</em> (e.g., within Extraversion, Conscientiousness, and Openness).</li>
+          <li>Facets clearly <strong>outperformed domains</strong> for popularity, reinforcing the value of high-fidelity, facet-level measurement.</li>
+        </ul>
+
+        <div class="cite">
+          de Vries, R. E., Pronk, J., Olthof, T., &amp; Goossens, F. A. (2020). Getting along and/or getting
+          ahead: Differential HEXACO personality correlates of likeability and popularity among adolescents.
+          <em>European Journal of Personality, 34</em>, 245–261.
+          <a href="https://doi.org/10.1002/per.2243" target="_blank" rel="noopener">https://doi.org/10.1002/per.2243</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TABLE -->
+  <section>
+    <div class="wrap">
+      <div class="narrow" style="margin:0 auto;">
+        <p class="kicker">Illustration</p>
+        <h2>The prerequisites, side by side</h2>
+        <p>
+          The table below distils everything above into a single reference. Rows separate
+          <strong>weak</strong> from <strong>strong</strong> effects; columns separate
+          <strong>masking</strong> from <strong>cancellation</strong>. The only structural difference
+          between the two columns is condition&nbsp;1 — whether the domain–criterion correlation is
+          non-zero (<span class="zero-yes">masking</span>) or zero (<span class="zero-no">cancellation</span>).
+          Weak versus strong turns on whether conditions 3 and 4 are joined by
+          <span class="op">OR</span> versus <span class="op">AND</span>. Here the criterion is
+          <em>workaholism</em>, the outcome studied in our manuscript under review.
+        </p>
+      </div>
+
+      <div class="table-scroll">
+        <table class="prereq">
+          <caption>
+            <span class="t-num">Table 1.</span>
+            <span class="t-title">Prerequisites for strong and weak masking and cancellation effects</span>
+          </caption>
+          <thead>
+            <tr>
+              <th></th>
+              <th class="mask-col">Masking</th>
+              <th class="cancel-col">Cancellation</th>
+            </tr>
+          </thead>
+          <tbody>
+            <!-- WEAK -->
+            <tr class="row-mask">
+              <th>Weak</th>
+              <td>
+                <ol class="cond-list">
+                  <li><span class="rvar">r<sub>Domain–Criterion</sub></span> <span class="op">≠</span> <span class="zero-yes">0</span></li>
+                  <li><span class="rvar">r<sub>Facet1–Criterion</sub></span> <span class="op">&gt;</span> <span class="rvar">r<sub>Facet2–Criterion</sub></span></li>
+                  <li><span class="rvar">r<sub>Facet1–Criterion</sub></span> <span class="op">&gt;</span> <span class="rvar">r<sub>Criterion–Domain</sub></span></li>
+                </ol>
+                <span class="connector">— OR —</span>
+                <ol class="cond-list" start="4" style="counter-reset:c 3;">
+                  <li><span class="rvar">r<sub>Facet2–Criterion</sub></span> <span class="op">&lt;</span> <span class="rvar">r<sub>Criterion–Domain</sub></span></li>
+                </ol>
+              </td>
+              <td>
+                <ol class="cond-list">
+                  <li><span class="rvar">r<sub>Domain–Criterion</sub></span> <span class="op">=</span> <span class="zero-no">0</span></li>
+                  <li><span class="rvar">r<sub>Facet1–Criterion</sub></span> <span class="op">&gt;</span> <span class="rvar">r<sub>Facet2–Criterion</sub></span></li>
+                  <li><span class="rvar">r<sub>Facet1–Criterion</sub></span> <span class="op">&gt;</span> <span class="rvar">r<sub>Criterion–Domain</sub></span></li>
+                </ol>
+                <span class="connector">— OR —</span>
+                <ol class="cond-list" start="4" style="counter-reset:c 3;">
+                  <li><span class="rvar">r<sub>Facet2–Criterion</sub></span> <span class="op">&lt;</span> <span class="rvar">r<sub>Criterion–Domain</sub></span></li>
+                </ol>
+              </td>
+            </tr>
+            <!-- STRONG -->
+            <tr class="row-mask">
+              <th>Strong</th>
+              <td>
+                <ol class="cond-list">
+                  <li><span class="rvar">r<sub>Domain–Criterion</sub></span> <span class="op">≠</span> <span class="zero-yes">0</span></li>
+                  <li><span class="rvar">r<sub>Facet1–Criterion</sub></span> <span class="op">&gt;</span> <span class="rvar">r<sub>Facet2–Criterion</sub></span></li>
+                  <li><span class="rvar">r<sub>Facet1–Criterion</sub></span> <span class="op">&gt;</span> <span class="rvar">r<sub>Criterion–Domain</sub></span></li>
+                </ol>
+                <span class="connector">— AND —</span>
+                <ol class="cond-list" start="4" style="counter-reset:c 3;">
+                  <li><span class="rvar">r<sub>Facet2–Criterion</sub></span> <span class="op">&lt;</span> <span class="rvar">r<sub>Criterion–Domain</sub></span></li>
+                </ol>
+              </td>
+              <td>
+                <ol class="cond-list">
+                  <li><span class="rvar">r<sub>Domain–Criterion</sub></span> <span class="op">=</span> <span class="zero-no">0</span></li>
+                  <li><span class="rvar">r<sub>Facet1–Criterion</sub></span> <span class="op">&gt;</span> <span class="rvar">r<sub>Facet2–Criterion</sub></span></li>
+                  <li><span class="rvar">r<sub>Facet1–Criterion</sub></span> <span class="op">&gt;</span> <span class="rvar">r<sub>Criterion–Domain</sub></span></li>
+                </ol>
+                <span class="connector">— AND —</span>
+                <ol class="cond-list" start="4" style="counter-reset:c 3;">
+                  <li><span class="rvar">r<sub>Facet2–Criterion</sub></span> <span class="op">&lt;</span> <span class="rvar">r<sub>Criterion–Domain</sub></span></li>
+                </ol>
+              </td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr>
+              <td colspan="3">
+                <em>Note.</em> <span class="rvar">r<sub>Domain–Criterion</sub></span>: correlation between the personality
+                domain and the criterion (workaholism). <span class="rvar">r<sub>Facet1–Criterion</sub></span>: correlation
+                between personality facet&nbsp;1 and the criterion (workaholism).
+                <span class="rvar">r<sub>Facet2–Criterion</sub></span>: correlation between personality facet&nbsp;2 and the
+                criterion. Facet&nbsp;1 is defined as the facet with the stronger relation to the criterion.
+              </td>
+            </tr>
+          </tfoot>
+        </table>
+      </div>
+
+      <div class="narrow" style="margin:22px auto 0;">
+        <div class="callout">
+          <span class="callout-h">Reading the table</span>
+          <p>
+            <strong>Masking vs. cancellation</strong> = is the domain related to the criterion at all
+            (condition&nbsp;1)? <strong>Weak vs. strong</strong> = must <em>one</em> of the facet–domain
+            comparisons hold (OR), or <em>both</em> (AND)? A strong effect is simply a weak effect that
+            also satisfies the second comparison.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEXT -->
+  <section>
+    <div class="wrap narrow" style="text-align:center;">
+      <h2 style="margin-bottom:14px;">See the logic in action</h2>
+      <p class="muted" style="max-width:56ch; margin:0 auto 8px;">
+        These conditions all hinge on statistical decisions — is a correlation "zero," is one correlation
+        "greater" than another? The interactive apps let you explore how those decisions play out under
+        both p-value and Bayesian reasoning.
+      </p>
+      <div class="btn-row" style="justify-content:center;">
+        <a class="btn primary" href="apps.html">Open the interactive apps <span class="arrow">→</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div>
+          <div class="brand" style="margin-bottom:14px;">
+            <span class="logo">M/C</span>
+            <span class="brand-txt">Masking &amp; Cancellation</span>
+          </div>
+          <p class="muted" style="font-size:0.88rem;">
+            An open resource on masking and cancellation effects in hierarchical personality models.
+          </p>
+        </div>
+        <div>
+          <h5>Navigate</h5>
+          <a href="index.html">Home</a>
+          <a href="definitions.html">Definitions &amp; studies</a>
+          <a href="paper.html">Paper (under review)</a>
+          <a href="apps.html">Interactive apps</a>
+        </div>
+        <div>
+          <h5>Code &amp; apps</h5>
+          <a href="https://github.com/jbuczny/masking_cancellation" target="_blank" rel="noopener">GitHub repository ↗</a>
+          <a href="https://maskingcancellation.shinyapps.io/pvalues/" target="_blank" rel="noopener">p-values app ↗</a>
+          <a href="https://maskingcancellation.shinyapps.io/bayesian/" target="_blank" rel="noopener">Bayesian app ↗</a>
+        </div>
+      </div>
+      <div class="foot-bottom">
+        <span class="muted">© <span id="yr"></span> Masking &amp; Cancellation project</span>
+        <span class="muted">Built as a static site · hosted on GitHub Pages</span>
+      </div>
+    </div>
+  </footer>
+  <script>document.getElementById('yr').textContent = new Date().getFullYear();</script>
+</body>
+</html>
